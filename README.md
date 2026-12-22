@@ -2,7 +2,7 @@
 
 * I'm <ins>Shubham</ins>, a Computer Science and Engineering Student.
 
-* I'm pursuing my BTech in CSE from Parul University, Gujrat, India.
+* I'm pursuing my B.Tech in CSE from Parul University, Gujrat, India.
 
 * I Have Complete my basic frontend part for web dev which includes html, css, js and also i have almost completed express js and node js, and currently I'm learning react js.
 
