@@ -70,8 +70,6 @@ I'm always interested in learning, sharing ideas and collaborating with other de
 ![](https://streak-stats.demolab.com/?user=Shubhamm-sah&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Shubhamm-sah&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### ✍️ Quote
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote=What%20you%20do%20when%20nobody%20is%20watching%20you%20defines%20you.)
 
----
-[![](https://komarev.com/ghpvc/?username=Shubhamm-sah&icon=0&color=0)](https://visitcount.itsvg.in)
