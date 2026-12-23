@@ -21,7 +21,7 @@
 
 ### About Me
 
-I'm a second-year B.Tech Computer Science and Engineering student at **Parul University, Gujrat, India**.
+I'm a ***second-year B.Tech student*** pursuing ***Computer Science and Engineering*** at **Parul University, Gujrat, India**.
 
 Interested in Web Development and Software Engineering/development and enjoy building projects that turn ideas into practical solutions.
 
